@@ -23,7 +23,7 @@ Select a heading with **↑/↓**, then **Enter** or **Space** to toggle it.
 pages; inline editing remains in the value cell. [Collapsed example](https://raw.githubusercontent.com/atomicdeploy/portable-shell/main/previews/controls-collapsed.png).
 Headings have continuous border rows above and below by default.
 [Compact sections](https://raw.githubusercontent.com/atomicdeploy/portable-shell/main/previews/controls-compact.png) omit those extra rows;
-see [presentation options](Options#presentation).
+see [presentation options](Options.md#presentation).
 
 Tabs are outside by default. Optional first-row tabs:
 [control panel](https://raw.githubusercontent.com/atomicdeploy/portable-shell/main/previews/controls-inside.png), [device table](https://raw.githubusercontent.com/atomicdeploy/portable-shell/main/previews/device-inside.png).
@@ -52,3 +52,9 @@ The script verifies the downloaded Agave/font-license and rasterizer hashes.
 These tools are never linked into PortableShell. Historical captures and source
 attribution are preserved separately under [provenance](https://github.com/atomicdeploy/portable-shell/blob/main/docs/provenance/README.md).
 
+
+## Progress and values
+
+![Meter variants](https://raw.githubusercontent.com/atomicdeploy/portable-shell/main/previews/meters.png)
+
+Emitted-byte replay fixture with simulated observations; [configuration](Meters.md).
