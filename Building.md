@@ -52,6 +52,6 @@ cmake -S . -B build-arm -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/arm-gcc.cmake
 cmake --build build-arm
 ```
 
-ARM32 GCC cross-build and symbol-audit results are recorded in GitHub Actions. Earlier local Clang measurements are historical evidence, not a description of the current build. Other ARM cores need their own CPU flags; targets without hardware division
+ARM32 GCC cross-build and symbol-audit results are recorded in GitHub Actions. Other ARM cores need their own CPU flags; targets without hardware division
 may require compiler arithmetic helpers. No startup code, board linker script, or
 flashable firmware is supplied—the library is linked into the caller's application.

@@ -12,8 +12,8 @@ soft green for strings, violet for commands/choices, and cyan for headings/actio
 Borders and surfaces are neutral. Selection uses background contrast independently
 of value color; Off is not an error. Typed controls supply the value's role;
 arbitrary read-only text is not guessed to be a status. RGB and 256-color terminals
-share these roles, while plain/ASCII output remains available. Explicit legacy
-palettes keep their existing IDs; `DeviceView::Semantic` selects the default policy.
+share these roles, while plain/ASCII output remains available. Explicit named
+palettes keep their existing IDs; `DeviceView::Default` selects the default policy.
 
 ## Presentation
 
@@ -100,7 +100,7 @@ legacy third column by default. Narrow terminals omit that optional third column
 | Red | theme red | Warm rose accents and surface |
 | One Dark | theme onedark | Distinct charcoal surface and familiar muted palette |
 
-These five palettes remain distinct. Default replaces the old semantic name; Cyan replaces lumen without changing its palette or numeric ID.
+These five palettes remain distinct: Default, Cyan, Violet, Red and OneDark.
 
 ### Terminal capabilities (not themes)
 
@@ -114,7 +114,7 @@ These five palettes remain distinct. Default replaces the old semantic name; Cya
 
 Palette, color depth and glyph selection are independent. Selecting a theme does not enable color or change color depth. Host configuration determines initial capabilities.
 
-Old theme semantic/lumen and theme color/ansi/mono/unicode/ascii commands remain accepted as hidden compatibility aliases. Help, menus and completion only advertise canonical names. C++ consumers use Theme::Default and Theme::Cyan; previous enumerators remain aliases with unchanged numeric IDs. The shared C palette constant is PS_THEME_DEFAULT; PS_STYLE_SEMANTIC remains a compatibility alias (PS_STYLE_DEFAULT already names a separate text style).
+Use `theme default|cyan|violet|red|onedark` for palettes and `display color rgb|ansi|mono` or `display glyphs unicode|ascii` for terminal capabilities. C++ consumers use `Theme::Default` and `Theme::Cyan`; the C default palette constant is `PS_THEME_DEFAULT`.
 
 Tables independently expose `PS_TABLE_GRID`, `PS_TABLE_RED_BORDER`, and
 `PS_TABLE_TITLE_BAR`; grid and title bar are enabled by default. Red borders are opt-in. Embedders select any
@@ -250,8 +250,7 @@ MCU capacity/style macros must match across translation units.
 
 ## Naming
 
-Public APIs, profiles and paths describe their function. Earlier names and their
-mappings are preserved in the [naming history](https://github.com/atomicdeploy/portable-shell/blob/main/docs/provenance/name-history.md).
+Public APIs, profiles and paths describe their function. Use canonical names in new consumers.
 
 
 ### Table scrollbar and selection marker
