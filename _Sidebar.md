@@ -12,6 +12,7 @@
 - [Service consoles](Service-consoles)
 - [📝 Text editor](Text-editor)
 - [🗂️ .env manager](Environment-editor)
+- [Dotted-key settings editor](Settings-editor)
 - [⚙️ Options](Options)
 - [🔌 Transports](Transports)
 - [🖥️ Host execution and remote providers](Host-execution)
