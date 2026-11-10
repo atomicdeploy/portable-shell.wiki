@@ -8,6 +8,7 @@
 - [🎞️ Animated previews](Animated-previews)
 - [⌨️ Shell](Shell)
 - [📋 Workspace](Workspace)
+- [Frame styles](Frame-styles)
 - [🔢 Menus](Menus)
 - [Service consoles](Service-consoles)
 - [📝 Text editor](Text-editor)
