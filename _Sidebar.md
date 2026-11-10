@@ -13,6 +13,7 @@
 - [📝 Text editor](Text-editor)
 - [🗂️ .env manager](Environment-editor)
 - [Dotted-key settings editor](Settings-editor)
+- [Semantic application accent](Semantic-accent)
 - [⚙️ Options](Options)
 - [🔌 Transports](Transports)
 - [🖥️ Host execution and remote providers](Host-execution)
